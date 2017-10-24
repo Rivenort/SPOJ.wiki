@@ -19,4 +19,4 @@ The first and only line of the standard output should contain a single integer e
 ## TIP 1
 Try to draw the situation. Arrange the rectangles into sequences specified by the side length.
 
-
+![](https://github.com/Rivenort/Storage/blob/master/AE00_1.png)
