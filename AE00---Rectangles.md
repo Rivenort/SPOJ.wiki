@@ -41,10 +41,6 @@ Thus in our algorithm we will move only from left to right and the bottom right 
 
 
 `
-#include <stdio.h>
-
-int main() {
-
 	int n;
 	scanf("%d", &n);
 
@@ -65,5 +61,5 @@ int main() {
 	printf("%d", result);
 
 	return 0;
-}`
+`
 
