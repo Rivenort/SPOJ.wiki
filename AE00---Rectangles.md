@@ -44,10 +44,7 @@ Thus in our algorithm we will move only from left to right and the bottom right 
 2. We always start going to the right from the square (i x i sides).
 3. If the rectangle dimensions are bigger than N then stop checking current line.
 
-`
-#include <stdio.h>
-
-int main() {
+`{
 
 	int n;
 	scanf("%d", &n);
@@ -69,6 +66,5 @@ int main() {
 	printf("%d", result);
 
 	return 0;
-}
-`
+}`
 
