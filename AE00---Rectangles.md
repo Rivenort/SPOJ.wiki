@@ -25,5 +25,6 @@ Try to draw the situation. Arrange the rectangles into sequences specified by th
 Specify the length of the sides.
 
 ![](https://github.com/Rivenort/Storage/blob/master/AE00_2.png)
+
 Now try to count the rectangles for different N value. Find the pattern.
 
