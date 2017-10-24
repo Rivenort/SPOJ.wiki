@@ -38,9 +38,13 @@ Now you see that the rectangles below the diagonal line are duplicated. We have 
 Thus in our algorithm we will move only from left to right and the bottom right corner. 
 
 ## CODE
-``
-`
 
+### Facts:
+1. In the first line of rectangles we've got always N possible rectangles.
+2. We always start going to the right from the square (i x i sides).
+3. If the rectangle dimensions are bigger than N then stop checking current line.
+
+`
 #include <stdio.h>
 
 int main() {
