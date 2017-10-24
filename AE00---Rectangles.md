@@ -17,4 +17,6 @@ The first and only line of the standard input contains one integer N (1 <= N <= 
 The first and only line of the standard output should contain a single integer equal to the number of different rectangles that Byteman can form using his squares.
  
 ## TIP 1
-Try to draw the situation. Arrange the rectangles into sequences specified by side length.
+Try to draw the situation. Arrange the rectangles into sequences specified by the side length.
+
+
