@@ -37,14 +37,8 @@ Draw the diagonal line across the surface. What have you perceived?
 Now you see that the rectangles below the diagonal line are duplicated. We have to include this fact into the code.
 Thus in our algorithm we will move only from left to right and the bottom right corner. 
 
-## CODE
-
 
 `
-//
-//
-//
-//
 
 #include <stdio.h>
 
