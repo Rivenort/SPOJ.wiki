@@ -35,5 +35,33 @@ Draw the diagonal line across the surface. What have you perceived?
 ## TIP 4
 
 Now you see that the rectangles below the diagonal line are duplicated. We have to include this fact into the code.
-Thus in our algorithm we will move only from left to down and the bottom right corner. 
+Thus in our algorithm we will move only from left to right and the bottom right corner. 
+
+## CODE
+
+`#include <stdio.h>
+
+int main() {
+
+	int n;
+	scanf("%d", &n);
+
+	int result = n;
+	int i = 2;
+	int j = 2;
+
+
+	while (i*i <= n) {
+		while (i*j <= n) {
+			++result;
+			++j;
+		}
+		++i;
+		j = i;
+	}
+
+	printf("%d", result);
+
+	return 0;
+}`
 
