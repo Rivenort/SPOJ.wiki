@@ -28,3 +28,12 @@ Specify the length of the sides.
 
 Now try to count the rectangles for different N value. Find the pattern.
 
+## TIP 3
+
+Draw the diagonal line across the surface. What have you perceived?
+
+## TIP 4
+
+Now you see that the rectangles below the diagonal line are duplicated. We have to include this fact into the code.
+Thus in our algorithm we will move only from left to down and the bottom right corner. 
+
