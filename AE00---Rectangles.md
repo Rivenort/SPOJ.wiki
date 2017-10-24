@@ -41,8 +41,9 @@ Thus in our algorithm we will move only from left to right and the bottom right 
 
 
 `
-
-
+.
+.
+.
 
 
 #include <stdio.h>
