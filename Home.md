@@ -1,2 +1,2 @@
-Welcome to the SPOJ wiki!
-There I'll gonna explain the SPOJ algorithms.
+Welcome to the SPOJ wiki,
+where I'm gonna explain the SPOJ algorithms.
